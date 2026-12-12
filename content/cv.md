@@ -20,12 +20,12 @@ Published as **Hafiz Muhammad Ali Zeeshan** · [Google Scholar](https://scholar.
 
 ## Experience
 
-**Head of AI and Emerging Technologies** — Adept Tech Solutions Inc., Silicon Valley (remote) · Jan 2025 – present
+**Cofounder and Head of AI and Emerging Technologies** — Adept Tech Solutions Inc., Silicon Valley (remote) · Jan 2025 – present
 **Principal AI Engineer** — Adept Tech Solutions Inc. · Nov 2023 – Dec 2024
-Lead the AI function end to end: strategy and technical direction; production multi-agent, RAG, MCP, and fine-tuned model systems optimized for cost and latency; inference optimization and quantization; cloud, hybrid, edge, and on-device deployment with CI/CD; governance and compliance; team mentoring.
+Lead the AI function end to end for an agentic AI and automation practice: 14 production systems across seven industries, for clients in the USA, Europe, the Middle East, and Asia. Strategy and technical direction; a data-foundation-first architecture (data integration, privacy and compliance, AI context delivery through RAG and MCP) under six service lines — voice agents, workflow and sales agents, copilots, synthetic data, compliance automation, and computer vision. Inference cost per task cut from $0.50 to $0.05 through caching and model selection by task; HIPAA-, GDPR-, and FERPA-aligned architectures built for SOC 2 audit-readiness; a diagnostic-to-pilot engagement model of about four weeks; cloud, hybrid, edge, and on-device deployment with CI/CD; team mentoring.
 
 **AI Strategy Lead** — AI Workforce, United Kingdom (remote) · Feb 2025 – present
-AI strategy across sales, marketing, and operations agents. LLM-powered multi-agent architectures, RAG pipelines over customer data and CRMs, model selection and evaluation, cloud-native AWS infrastructure, and oversight of frontend, backend, and cloud engineering teams.
+AI strategy across sales, marketing, and operations agents. LLM-powered multi-agent architectures, RAG pipelines over customer data and CRMs, model selection and evaluation, cloud-native AWS infrastructure, and oversight of frontend, backend, and cloud engineering teams. Reported results: 150+ qualified leads a month, 95% of the pipeline automated, 65% lower sales-operations cost.
 
 **PhD Candidate** — IPT Lab, SEECS NUST · Jan 2024 – present
 Advised by Dr. Syed Ali Hassan. Physical AI over 6G IoT networks: world models for the wireless physical world, energy-aware edge compute, agent networking, and safe intelligence under link loss. Earlier work on deep RL for CR-NOMA backscatter communication.
@@ -107,11 +107,13 @@ Physical and embodied AI over wireless · world models for the wireless physical
 
 **AI & ML** — agentic AI and multi-agent orchestration · MCP integration · RAG and vector search · model fine-tuning and custom training · inference optimization and model compression · quantization and knowledge distillation · generative AI (LLMs, vision, speech) · deep and reinforcement learning · transformers, BERT, LSTM · computer vision · prompt engineering · predictive analytics and anomaly detection
 
+**Data foundation** — customer data integration and pipelines · cloud data integration (iPaaS) and migration · synthetic data generation · data masking and tokenization · AI-ready data products · AI runtime governance, evaluation, and observability
+
 **Platforms & engineering** — AWS, Azure, GCP · SageMaker · Docker and Kubernetes · CI/CD and MLOps pipelines · API-first and microservices architecture · hybrid and edge AI deployment · IoT and edge computing · Hadoop · Python, MATLAB/Simulink, JavaScript · Git and GitLab
 
 **Theory** — convex and mathematical optimization · probability and Bayesian statistics · mathematical modelling · algorithm development · wireless communication systems
 
-**Leadership** — AI strategy and roadmap development · AI governance, ethics, and explainability · building and leading AI teams · cross-functional stakeholder engagement · change management and AI adoption · vendor and partner management · translating technical concepts into business value
+**Leadership** — AI strategy and roadmap development · client diagnostics and engagement design, from first call to production · compliance-by-design delivery (HIPAA, GDPR, SOC 2) · AI governance, ethics, and explainability · building and leading AI teams · cross-functional stakeholder engagement · change management and AI adoption · vendor and partner management · translating technical concepts into business value
 
 ## Languages
 

@@ -4,25 +4,44 @@ showTableOfContents: true
 cardView: false
 ---
 
-Over a decade in industry alongside the research — from operating a national telecom core network to leading an AI function. Fourteen production AI systems shipped since 2022, cutting client cost and turnaround by roughly 60% on average.
+Over a decade in industry alongside the research — from operating a national telecom core network to co-founding and leading an AI practice. Fourteen production AI systems shipped since 2022 across seven industries, cutting client cost and turnaround by roughly 60% on average.
 
 ## Leadership
 
-<!-- TODO(Ali): add publishable scale figures here — team size, number of
-     clients or deployments, revenue or cost influenced. None are stated yet
-     because none are on record in this repo. -->
+<!-- Scale figures below come from the Adept Tech Solutions 2026 pitch deck.
+     TODO(Ali): team size and revenue or cost influenced are still not on
+     record anywhere, so they are not stated. -->
 
-### Head of AI and Emerging Technologies — Adept Tech Solutions Inc.
+### Cofounder and Head of AI and Emerging Technologies — Adept Tech Solutions Inc.
 
 *Silicon Valley (remote/hybrid) · Nov 2023 – Present · Principal AI Engineer until Dec 2024*
 
-I own the company's AI function end to end, from direction to shipped systems.
+As cofounder I own the company's AI function end to end, from direction to shipped systems.
+
+**14 production systems · 7 industries · 5+ markets** — live systems in healthcare, fintech, real estate, logistics, education, hospitality, and sales, for clients in the USA, Europe, the Middle East, and Asia.
 
 - **Strategy and direction** — set the AI strategy, roadmap, and technical direction, and turn them into decisions executives and partners can act on.
-- **Delivery** — take multi-agent, retrieval, and fine-tuned model systems from idea to production for enterprise clients.
-- **Cost of running AI** — keep serving costs and response times in budget through inference optimization, model compression, and the right mix of cloud, edge, and on-device deployment.
-- **Risk and governance** — build transparency, explainability, and bias controls in from the start, so systems pass compliance review rather than stall at it.
+- **Delivery** — take voice agents, multi-agent workflows, copilots, and fine-tuned model systems from idea to production. The brief is the same every time: production systems, not demos.
+- **Data foundation first** — connect, protect, and deliver a client's data before any agent runs on it, so answers are grounded in governed data, agents stay inside set limits, and customer data stays protected.
+- **Cost of running AI** — keep serving costs and response times in budget through caching, model selection by task, model compression, and the right mix of cloud, edge, and on-device deployment. On the delivery platform, inference cost per task fell from $0.50 to $0.05.
+- **Risk and governance** — build explainability, audit logging, and PII controls in from the start: HIPAA-aligned, GDPR-safe, and FERPA-safe architectures built for SOC 2 audit-readiness, so systems pass compliance review rather than stall at it.
+- **How engagements run** — a diagnostic session, a written architecture blueprint signed off before build, a two-week pilot on real data, a production rollout with CI/CD, observability, and runbooks, then monthly KPI reviews. About four weeks from first call to a working pilot.
 - **People** — build and mentor the AI team.
+
+#### What the practice delivers
+
+Three data services first, then three families of agents on top of them.
+
+| Service | What it covers | Reported result |
+|---|---|---|
+| **Data integration** | Customer data integration, pipelines, cloud integration (iPaaS), migration | 12 custom integrations, 5 CRMs synced |
+| **Data privacy & compliance** | Synthetic data, test data management, masking, tokenization | 0 PII exposed; HIPAA- and GDPR-aligned |
+| **AI context delivery** | AI-ready data products, runtime governance, RAG and MCP, evaluation and observability | 60% less admin time on patient intake |
+| **Voice AI agents** | Inbound reception and booking, outbound qualification, live human handoff | 70% lower reception cost; under 4 s to answer |
+| **Workflow & sales agents** | Autonomous prospecting, multi-channel outreach, CRM-native automation | 150+ qualified leads a month; 95% of pipeline automated |
+| **Copilots, compliance & vision** | Conversational apps, compliance automation, computer vision and 3D | 65% admin time saved; 100% audit-ready reporting |
+
+Results are client-reported outcomes from delivered systems, not independently measured benchmarks.
 
 ### AI Strategy Lead — AI Workforce
 
@@ -34,6 +53,8 @@ I define and lead AI strategy for a workforce of AI agents across sales, marketi
 - Own model selection, evaluation, and performance, so quality is measured rather than assumed.
 - Direct the frontend, backend, and cloud engineering teams, and set milestones and the delivery roadmap.
 - Architect the AWS infrastructure for scale, security, and cost control.
+
+Reported results: 150+ qualified leads a month, 95% of the sales pipeline automated, and 65% lower sales-operations cost.
 
 ### Founder & CEO — NeuralStacks
 

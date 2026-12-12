@@ -4,14 +4,14 @@ weight = 1
 
 [params]
   dateFormat = "2 January 2006"
-  description = "Ali Zeeshan — Head of AI at Adept Tech Solutions and PhD candidate at SEECS NUST. AI strategy, production AI systems, and research on physical AI over 6G IoT networks: world models, agents, and safe intelligence at the wireless edge."
+  description = "Ali Zeeshan — Cofounder and Head of AI and Emerging Technologies at Adept Tech Solutions and PhD Candidate at SEECS NUST. AI strategy, production AI systems, and research on physical AI over 6G IoT networks: world models, agents, and safe intelligence at the wireless edge."
 
 [params.author]
   name = "Ali Zeeshan"
   image = "img/author.jpg"      # replace assets/img/author.jpg with your photo (square)
   # Rendered with markdownify inside an <h2>; <br> separates the lines.
   # The Urdu name lives in the navbar logo now, so it is not repeated here.
-  headline = "Head of AI @ **Adept Tech Solutions** · PhD @ **NUST**<br><span class=\"text-base\">Engineer by trade, theorist by training</span>"
+  headline = "Cofounder and Head of AI and Emerging Technologies @ **Adept Tech Solutions**<br>PhD Candidate @ **NUST**<br><span class=\"text-base\">Engineer by trade, theorist by training</span>"
   bio = "Physical AI over 6G IoT networks: world models, agents, and safe intelligence at the wireless edge."
   links = [
     { linkedin = "https://www.linkedin.com/in/alizeeshan07/" },
