@@ -11,7 +11,7 @@
 #   status   optional chip, e.g. "Under revision". Used by the inprogress group.
 #   links    optional list of {name, url}
 #
-# DOIs: only the four published papers have one. Crossref and arXiv were both
+# DOIs: only the published papers have one. Crossref and arXiv were both
 # queried by title for every manuscript in the inprogress group on 14 Oct 2026
 # and none is indexed anywhere, which is expected — they are not out yet. Add
 # the DOI to an entry at the moment it is assigned, not before.
@@ -27,6 +27,17 @@
   venue: "IEEE Global Communications Conference (GLOBECOM), Macau"
   status: "Accepted — to appear"
   takeaway: "Parameter-efficient federated fine-tuning of a learned physical layer, with a per-cell low-rank adapter for each 3GPP clustered-delay-line profile."
+
+- group: accepted
+  sortkey: 202612
+  year: 2026
+  date: "December 2026"
+  title: "Geometry-Aware World Models for Resource Management in LEO Satellite-Terrestrial Networks"
+  authors: "M. S. Farrukh, W. H. Kabir, **H. M. A. Zeeshan**, S. A. Hassan, H. Arslan"
+  venue: "IEEE Open Journal of the Communications Society, early access"
+  links:
+    - name: "DOI"
+      url: "https://doi.org/10.1109/OJCOMS.2026.3768260"
 
 - group: accepted
   sortkey: 202509
@@ -154,13 +165,6 @@
   year: 2026
   title: "Multi-UAV Integrated Sensing and Communication: Cooperative Fisher-Information Fusion for Mission-Priority Secure Beamforming against an Intelligent Aerial Eavesdropper"
   authors: "W. H. Kabir, M. Sadiq, **H. M. A. Zeeshan**, S. A. Hassan, K. Kaur, S. I. Ahmed, A. M. Mostafa"
-  venue: "Journal article"
-  status: "Under revision"
-
-- group: inprogress
-  sortkey: 202609
-  year: 2026
-  title: "Geometry-Aware World Models for Resource Management in LEO Satellite-Terrestrial Networks"
   venue: "Journal article"
   status: "Under revision"
 
