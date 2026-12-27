@@ -19,7 +19,7 @@ The programme stands on four pillars. The first two are the core, the third is a
 
 A good driver does not only see the road; she predicts what happens next. I want a drone or robot to predict two things at once: the scene around it and the radio signal it depends on. A machine that knows its connection will drop around the next corner can plan its route, and what it sends, before that happens. The emphasis is on models small enough to run on the device or at the edge, and on knowing how far to trust the prediction.
 
-**Related work:** geometry-aware world models for resource management in LEO satellite-terrestrial networks (under revision).
+**Related work:** geometry-aware world models for resource management in LEO satellite-terrestrial networks (*IEEE Open Journal of the Communications Society*, 2026).
 
 ## 2. Energy-aware edge compute
 
